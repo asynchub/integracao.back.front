@@ -1,0 +1,15 @@
+@baseUrl = http://localhost:3333/api
+
+### Create user
+
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+  "name": "Jose",
+  "email": "jose@example.com",
+  "phone": "1234567890"
+}
+
+### Get users
+GET {{baseUrl}}/users
